@@ -1,0 +1,3 @@
+- Lỗi 1: Sai http method: PostMapping dùng để tạo mới chứ không dùng để cập nhật
+- Lỗi 2: Thiếu xử lí id không tồn tại: nếu không tồn tại sẽ trả về 404
+- Lỗi 3: Thiếu Response Entity: sẽ luôn trả về 200, không thể trả về 404
